@@ -11,6 +11,11 @@ input {
     border-width: 1px;
     width: 100%;
     border-color: var(--color-indigo-400);
+    height: 44 px;
+    padding-left: 13px;
+    padding-right: 13px;
+    
+
 }
 
 
@@ -19,16 +24,22 @@ body {
     background-color: #0a0a0a;                    /* запасной цвет */
 
     background-image:
+            url("/images/pattern-lines.svg"),
+            url("/images/pattern-circle.svg"),
             url('/images/pattern-squiggly-line-top.svg'),      /* самый верхний слой */
             url('/images/pattern-squiggly-line-bottom-desktop.svg'), /* средний слой */
             url('/images/background-desktop.png');             /* самый нижний слой (основной фон) */
 
     background-size:
+            cover,
+            10%,
             26%,          /* верхний паттерн */
             50%,          /* нижний паттерн */
             cover;        /* основной фон */
 
     background-position:
+            center,
+            right,
             top right,    /* верхний паттерн */
             bottom left,  /* нижний паттерн */
             center;       /* основной фон */
@@ -36,9 +47,13 @@ body {
     background-repeat:
             no-repeat,
             no-repeat,
+            no-repeat,
+            no-repeat,
             no-repeat;
 
     background-attachment:
+            fixed,
+            fixed,
             fixed,
             fixed,
             fixed;
