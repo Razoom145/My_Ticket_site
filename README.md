@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Генератор билетов на мероприятие
 
-## Getting Started
+Это веб-приложение для генерации персонального билета на мероприятие.
 
-First, run the development server:
+Пользователь заполняет форму, указывая:
+
+* имя;
+* электронную почту;
+* GitHub username;
+* аватар.
+
+После отправки формы приложение автоматически создает персональный билет с введёнными данными.
+
+---
+
+##  Функционал проекта
+
+* загрузка аватара пользователя;
+* ввод имени;
+* ввод электронной почты;
+* ввод GitHub username;
+* генерация персонального билета;
+* переход на отдельную страницу с отображением билета;
+* сохранение данных пользователя для дальнейшего отображения.
+
+---
+
+##  Используемые технологии
+
+Проект создан с использованием:
+
+* **Next.js**
+* **React**
+* **TypeScript**
+* **Tailwind CSS**
+
+---
+
+##  Описание работы
+
+На главной странице пользователь заполняет регистрационную форму.
+
+После нажатия на кнопку **Generate My Ticket**:
+
+1. введённые данные сохраняются;
+2. пользователь автоматически перенаправляется на страницу билета;
+3. отображается персональный билет с именем, почтой, GitHub username и аватаром пользователя.
+
+---
+
+##  Цель проекта
+
+Этот проект был создан для практики:
+
+* работы с формами в React;
+* использования `useState`;
+* обработки событий;
+* маршрутизации в Next.js;
+* передачи данных между страницами;
+* создания интерактивных пользовательских интерфейсов.
+
+---
+
+## Источник дизайна
+
+Идея проекта и дизайн интерфейса были взяты с платформы **Frontend Mentor**, где представлены практические задания для frontend-разработчиков.
+
+---
+
+## Планы по улучшению
+
+В дальнейшем планируется добавить:
+
+* валидацию формы;
+* сообщения об ошибках;
+* улучшенную обработку загрузки аватара;
+* адаптивность для мобильных устройств;
+* улучшенный UI билета.
+
+---
+
+## ▶ Запуск проекта
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+После запуска приложение будет доступно по адресу:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Автор
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Проект создан в учебных целях для практики frontend-разработки и пополнения портфолио.
