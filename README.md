@@ -1,33 +1,33 @@
-# Генератор билетов на мероприятие
+# Event Ticket Generator
 
-Это веб-приложение для генерации персонального билета на мероприятие.
+This is a web application for generating a personalized event ticket.
 
-Пользователь заполняет форму, указывая:
+The user fills out a form by providing:
 
-* имя;
-* электронную почту;
+* name;
+* email address;
 * GitHub username;
-* аватар.
+* avatar.
 
-После отправки формы приложение автоматически создает персональный билет с введёнными данными.
-
----
-
-##  Функционал проекта
-
-* загрузка аватара пользователя;
-* ввод имени;
-* ввод электронной почты;
-* ввод GitHub username;
-* генерация персонального билета;
-* переход на отдельную страницу с отображением билета;
-* сохранение данных пользователя для дальнейшего отображения.
+After submitting the form, the application automatically creates a personalized ticket with the entered information.
 
 ---
 
-##  Используемые технологии
+## Project Features
 
-Проект создан с использованием:
+* avatar upload;
+* name input;
+* email input;
+* GitHub username input;
+* personalized ticket generation;
+* redirect to a separate ticket page;
+* saving user data for display.
+
+---
+
+## Technologies Used
+
+This project was built using:
 
 * **Next.js**
 * **React**
@@ -36,64 +36,70 @@
 
 ---
 
-##  Описание работы
+## How It Works
 
-На главной странице пользователь заполняет регистрационную форму.
+On the main page, the user fills out the registration form.
 
-После нажатия на кнопку **Generate My Ticket**:
+After clicking the **Generate My Ticket** button:
 
-1. введённые данные сохраняются;
-2. пользователь автоматически перенаправляется на страницу билета;
-3. отображается персональный билет с именем, почтой, GitHub username и аватаром пользователя.
-
----
-
-##  Цель проекта
-
-Этот проект был создан для практики:
-
-* работы с формами в React;
-* использования `useState`;
-* обработки событий;
-* маршрутизации в Next.js;
-* передачи данных между страницами;
-* создания интерактивных пользовательских интерфейсов.
+1. the entered data is saved;
+2. the user is automatically redirected to the ticket page;
+3. a personalized ticket is displayed with the user's name, email, GitHub username, and avatar.
 
 ---
 
-## Источник дизайна
+## Project Goal
 
-Идея проекта и дизайн интерфейса были взяты с платформы **Frontend Mentor**, где представлены практические задания для frontend-разработчиков.
+This project was created to practice:
 
----
-
-## Планы по улучшению
-
-В дальнейшем планируется добавить:
-
-* валидацию формы;
-* сообщения об ошибках;
-* улучшенную обработку загрузки аватара;
-* адаптивность для мобильных устройств;
-* улучшенный UI билета.
+* working with forms in React;
+* using `useState`;
+* event handling;
+* routing in Next.js;
+* passing data between pages;
+* building interactive user interfaces.
 
 ---
 
-## ▶ Запуск проекта
+## Design Source
+
+The project idea and UI design were taken from **Frontend Mentor**, a platform that provides practical challenges for frontend developers.
+
+---
+
+## Future Improvements
+
+Planned future improvements include:
+
+* form validation;
+* error messages;
+* improved avatar upload handling;
+* mobile responsiveness;
+* enhanced ticket UI.
+
+---
+
+## ▶ Run the Project
 
 ```bash
 npm install
 npm run dev
 ```
 
-После запуска приложение будет доступно по адресу:
+After запуск, the application will be available at:
 
 ```bash
 http://localhost:3000
 ```
 
+or
+
+```bash
+https://my-ticket-site.vercel.app
+```
+
 ---
 
-## Автор
+## Author
 
-Проект создан в учебных целях для практики frontend-разработки и пополнения портфолио.
+This project was created for educational purposes to practice frontend development skills and build a portfolio.
